@@ -12,7 +12,7 @@
 
 ** https://github.com/spring-projects/spring-security-samples/tree/main/servlet/spring-boot/java/oauth2/login[Login]
 
-** Resource Server
+** **Resource Server**
 
 *** https://github.com/spring-projects/spring-security-samples/tree/main/servlet/spring-boot/java/oauth2/resource-server/hello-security[Hello world]
 
@@ -25,4 +25,28 @@
 *** https://github.com/spring-projects/spring-security-samples/tree/main/servlet/spring-boot/java/oauth2/resource-server/static[Static]
 
 ** https://github.com/spring-projects/spring-security-samples/tree/main/servlet/spring-boot/java/oauth2/webclient[Web Client]
+
+* **SAML 2.0**
+
+** https://github.com/spring-projects/spring-security-samples/tree/main/servlet/spring-boot/java/saml2-login[Login & Logout]
+
+* **Authentication**
+
+** Pre-authentication
+
+** Remember-me
+
+** **Username and password**
+
+*** Form
+
+*** In-memory `UserDetailsService`
+
+*** JDBC
+
+*** LDAP
+
+*** Multi-factor authentication
+
+*** Custom `UserDetails`
 
